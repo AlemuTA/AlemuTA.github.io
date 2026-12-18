@@ -1049,6 +1049,7 @@
         <p class="section-label" style="margin-top:1.6rem;margin-bottom:0.6rem;">Technical Contributions</p>
         <ul class="tl-bullets">
           <li>Integrated LLM-based AI to support target identification for immunotherapy antibody design in oncology.</li>
+          <li>Analysed whole-exome sequencing (WES) and copy-number variation (CNV) data to assess how representative organoid models are of their source tissue, comparing tissue and organoid samples from tumour and normal (healthy) origins.</li>
           <li>Developed a database integrating pre-clinical and clinical drug discovery data to assist translation of in-vitro and in-vivo findings for safety and efficacy prediction in clinical trials.</li>
           <li>Automated image analysis for Colony Formation Unit (CFU) counting from clonogenic assays for drug screening.</li>
           <li>Developed the methodological framework behind the R package <strong>voomCLR</strong> and validated it through a simulation study, enabling differential cell composition analysis of single-cell experiments (scRNA-seq, flow cytometry, CyTOF).</li>
@@ -1327,6 +1328,12 @@
       <div style="font-size:1.6rem;margin-bottom:0.9rem;">🧫</div>
       <p class="skill-group-label">Single-Cell Experimental Design Guidelines</p>
       <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.75;">Developing prospective and retrospectively applicable guidelines for optimising the design of single-cell experiments — covering sample size, batch structure, and power considerations to maximise reproducibility and biological signal.</p>
+    </div>
+
+    <div class="skill-group" style="padding:1.8rem 1.8rem;border-radius:12px;">
+      <div style="font-size:1.6rem;margin-bottom:0.9rem;">📐</div>
+      <p class="skill-group-label">Single-Cell Design for Cell Composition Studies</p>
+      <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.75;">Developing a guideline and a statistical tool for designing single-cell experiments that estimate cell-type abundances accurately, so that shifts in cell composition — such as immune-cell composition — can be detected reliably. Accurate abundance estimates are essential for understanding treatment response and exploring the tumour microenvironment.</p>
     </div>
 
     <div class="skill-group" style="padding:1.8rem 1.8rem;border-radius:12px;">
@@ -1647,6 +1654,13 @@
     </div>
   </div>
   <div class="pub-grid">
+
+    <div class="pub-card fade-up">
+      <div class="pub-badge">2026</div>
+      <div class="pub-year">Blood Cancer Discovery · American Association for Cancer Research</div>
+      <div class="pub-title">A phase 1, first-in-human study of safimaltib, a MALT1 inhibitor, in B-lymphocytic malignancies</div>
+      <div class="pub-authors">Mark Hertzberg, Chan Y. Cheah, Stephen Opat, … Changchun Deng, <strong>Alemu Takele Assefa</strong>, Sandy Van Hemelryck, … John F. Gerecitano, Franck Morschhauser</div>
+    </div>
 
     <div class="pub-card fade-up">
       <div class="pub-badge">2025</div>
@@ -2871,6 +2885,7 @@ const CV = {
       { x: "Supervised (Summer 2023) an internship building an integrated modelling and visualisation framework for in-vitro drug efficacy and safety endpoints — cytotoxicity, T-cell activation and cytokine release.", tags:["leadership","visualization","drug discovery","cytometry","statistics"] },
       { x: "Leading (2026) an internship benchmarking best practice for cell-label transfer between single-cell and spatial transcriptomics.", tags:["leadership","single-cell","genomics","biomarker"] },
       { x: "Integrated large language model (LLM)-based AI to support target identification for immunotherapy antibody design in oncology.", tags:["ai","drug discovery","immunotherapy","oncology"] },
+      { x: "Analysed whole-exome sequencing (WES) and copy-number variation (CNV) data to assess how representative organoid models are of their source tissue, comparing tissue and organoid samples from tumour and normal (healthy) origins.", tags:["genomics","oncology","drug discovery","statistics"] },
       { x: "Built a database integrating pre-clinical and clinical drug-discovery data to translate in-vitro/in-vivo findings into clinical safety and efficacy predictions and support dose optimisation.", tags:["clinical","drug discovery","database","translational"] },
       { x: "Developed the methodological framework behind the R package voomCLR and validated it through a simulation study, enabling differential cell-composition analysis of single-cell experiments (scRNA-seq, flow cytometry, CyTOF).", tags:["r","single-cell","cytometry","statistics","software","genomics","differential expression","simulation"] },
       { x: "Developed and automated a metric to optimise bi-specific antibody design for cancer immunotherapy using single-cell RNA-seq data.", tags:["immunotherapy","single-cell","genomics","oncology","drug discovery"] },
@@ -2900,6 +2915,7 @@ const CV = {
     { k:"Professional", v:"leadership, teamwork, scientific communication, documentation", tags:["leadership","teaching"] }
   ],
   publications: [
+    { t:"A phase 1, first-in-human study of safimaltib, a MALT1 inhibitor, in B-lymphocytic malignancies", v:"Blood Cancer Discovery, American Association for Cancer Research", y:2026, first:false, tags:["clinical","oncology","drug discovery","statistics"] },
     { t:"Assessing differential cell composition in single-cell studies using voomCLR", v:"Bioinformatics, Oxford University Press", y:2025, first:true, tags:["single-cell","statistics","cytometry","r","differential expression","genomics"] },
     { t:"Differential detection workflows for multi-sample single-cell RNA-seq data", v:"BMC Genomics, Springer", y:2025, first:false, tags:["single-cell","genomics","differential expression","automation"] },
     { t:"Strategies for addressing pseudoreplication in multi-patient scRNA-seq data", v:"bioRxiv", y:2024, first:false, tags:["single-cell","statistics","genomics","design"] },
